@@ -10,7 +10,7 @@ The main CRUD table is `appointments`. The app uses a React/Vite website, a cust
 
 - **Live website:** Not provided
 - **Express API:** Not provided
-- **GitHub repository:** Not provided
+- **GitHub repository:** https://github.com/reyaniel470-mae/Parsu-student-appointment-system.git
 
 ## Team members
 
