@@ -9,8 +9,9 @@ The main CRUD table is `appointments`. The app uses a React/Vite website, a cust
 ## Live links
 
 - **Live website:** (https://parsuqueue.vercel.app/)
-- **Express API:** Not provided
-- **GitHub repository:** https://github.com/reyaniel470-mae/Parsu-student-appointment-system.git
+- **Express API:** https://parsu-student-appointment-system-22sj-gs47wyu1s.vercel.app/api/health
+- **GitHub repository:** 
+- https://github.com/reyaniel470-mae/Parsu-student-appointment-system.git
 
 ## Team members
 
